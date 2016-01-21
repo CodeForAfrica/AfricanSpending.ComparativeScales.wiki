@@ -33,3 +33,14 @@ copy/paste one element and fill with the new information
 |credits|credits of the icon used|
 |objvalue|the cost in USD of 1 item|
 |iconUrl|add the name of the icon to the icon folder|
+
+### add icon
+
+browse to editors' pick icons folder:
+
+``` sh
+$ cd app/data/editorpicks/icons/
+```
+
+and add here the icon. 
+Follow the guidelines for creating the icon.
