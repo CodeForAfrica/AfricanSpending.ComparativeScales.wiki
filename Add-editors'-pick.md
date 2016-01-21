@@ -43,7 +43,7 @@ $ cd app/data/editorpicks/icons/
 ```
 
 and add here the icon. 
-Follow the guidelines for creating the icon.
+Follow the [guidelines](https://thenounproject.com/handbook/create/#technical_guidelines) for creating the icon.
 
 ### re-build the project
 
