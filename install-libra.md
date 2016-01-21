@@ -32,7 +32,9 @@ install bower dependencies:
 $ bower install
 ```
 
-to run the app in development mode:
+###Run the app
+
+development:
 
 ``` sh
 $ grunt serve
@@ -40,10 +42,10 @@ $ grunt serve
 
 You can now open the app at [http://localhost:9000](http://localhost:9000)
 
-to build the app:
+production:
 
 ``` sh
 $ grunt build
 ```
 
-**note:** running ```$ grunt build``` will automatically publish the app on ```gh-pages``` branch and make it will available at ```http://[your username].github.io/AfricanSpending.ComparativeScales/```
+**note:** running ```$ grunt build``` will automatically publish the app on ```gh-pages``` branch and make it available at ```http://[your username].github.io/AfricanSpending.ComparativeScales/```
