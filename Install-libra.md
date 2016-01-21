@@ -1,4 +1,3 @@
-##Installation
 If you want to run _Libra_ locally on your machine, be sure you have the following requirements installed.
 
 ###Requirements
