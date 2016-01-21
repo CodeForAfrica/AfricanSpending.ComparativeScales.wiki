@@ -44,3 +44,19 @@ $ cd app/data/editorpicks/icons/
 
 and add here the icon. 
 Follow the guidelines for creating the icon.
+
+### re-build the project
+
+browse to Libra root folder:
+
+``` sh
+$ cd AfricanSpending.ComparativeScales
+```
+
+re-build the app
+
+``` sh
+$ grunt build
+```
+
+see [here](http://codeforafrica.github.io/AfricanSpending.ComparativeScales) the result!
