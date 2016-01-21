@@ -47,4 +47,6 @@ You can now open the app at [http://localhost:9000](http://localhost:9000)
 $ grunt build
 ```
 
+the app will be available in the ```dist/``` folder
+
 **note:** running ```$ grunt build``` will automatically publish the app on ```gh-pages``` branch and make it available at ```http://[your username].github.io/AfricanSpending.ComparativeScales/```
