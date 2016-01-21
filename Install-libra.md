@@ -34,7 +34,7 @@ $ bower install
 
 ###Run the app
 
-development:
+**development:**
 
 ``` sh
 $ grunt serve
@@ -42,7 +42,7 @@ $ grunt serve
 
 You can now open the app at [http://localhost:9000](http://localhost:9000)
 
-production:
+**production:**
 
 ``` sh
 $ grunt build
