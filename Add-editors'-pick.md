@@ -22,6 +22,7 @@ copy/paste one element and fill with the new information
     "source": "http://thesource.com",
     "credits": "Created by Joe Doe from the Noun Project",
     "objvalue": 300,
+    "costDate": "2016/02/27",
     "iconUrl": "data/editorpicks/icons/icon3.svg"
   }
 ```
@@ -32,6 +33,7 @@ copy/paste one element and fill with the new information
 |source|the source of the comparison value. Max 100 characters|
 |credits|credits of the icon used|
 |objvalue|the cost in USD of 1 item|
+|costDate|when the cost was checked/converted from other currencies|
 |iconUrl|add the name of the icon to the icon folder|
 
 ### add icon
